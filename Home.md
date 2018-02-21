@@ -32,8 +32,15 @@ daps --version
 _This concludes installation of documentation tools and packages._
 
 ## Installing Asciidoctor
+1. #### Open a terminal and type the following command: (you may need sudo depending on your ruby env.)
+```
+gem install asciidoctor
+```
 
-
+2. #### If the asciidoctor gem installed  successfully, the asciidoctor command line interface(CLI) will be available on your PATH. To confirm that is is available execute:
+```
+asciidoctor --version
+```
 
 ## Using Asciidoctor to output Docbook 5 XML
 
