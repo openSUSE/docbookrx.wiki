@@ -91,4 +91,14 @@ mysample.adoc  mysample.html  mysample.xml
 
 ## Using Daps to convert Docbook XML => PDF and HTML
 
+Clone a SUSE documentation product repository locally. E.g doc-cloud, doc-sle, doc-susemanager etc.
+
+To convert an existing product execute the following daps commands from the (CLI):
+```
+$ daps -d PATH_TO_DC_FILE OUTPUT_FORMAT
+# From the doc-susemanager dir:
+$ daps -d DC-create-all html
+$ daps -d DC-create-all pdf
+```
+
 
