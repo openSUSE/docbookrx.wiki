@@ -37,6 +37,15 @@ _This concludes installation of documentation tools and packages._
 $ gem install asciidoctor
 ```
 
+1.1. ##### Additional asciidoctor requirements
+
+These gems are needed to successfully pass the `asciidoctor` testsuite
+
+- asciimath
+- coderay
+- erubis
+- slim
+
 2. #### If the asciidoctor gem installed  successfully, the asciidoctor command line interface(CLI) will be available on your PATH. To confirm that is is available execute:
 ```
 $ asciidoctor --version
